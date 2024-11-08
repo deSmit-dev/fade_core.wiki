@@ -10,11 +10,9 @@
   2.5 [`\my-module.fmod`](https://github.com/Septus10/FadeCore/wiki/modules#25-my-modulefmod)  
 
 3. [**Project**](https://github.com/Septus10/FadeCore/wiki/project)  
-  3.1 [`.fproject`](https://github.com/Septus10/FadeCore/wiki/fproject)  
-  3.2 [`.fmod`](https://github.com/Septus10/FadeCore/wiki/fmod)  
-  3.3 [`.fimpl`](https://github.com/Septus10/FadeCore/wiki/fimpl)
+  3.1 
 
 4. [**Configuration**](https://github.com/Septus10/FadeCore/wiki/configuration#1-configuration)  
-  4.1 [Project Configuration](https://github.com/Septus10/FadeCore/wiki/fproject.md)  
-  4.2 [Module Configuration](https://github.com/Septus10/FadeCore/wiki/fmod.md)  
-  4.3 [Module Implementation Configuration](https://github.com/Septus10/FadeCore/wiki/fimpl.md)
+  4.1 [Project Configuration](https://github.com/Septus10/FadeCore/wiki/fproject)  
+  4.2 [Module Configuration](https://github.com/Septus10/FadeCore/wiki/fmod)  
+  4.3 [Module Implementation Configuration](https://github.com/Septus10/FadeCore/wiki/fimpl)
